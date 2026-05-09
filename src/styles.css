@@ -35,8 +35,9 @@ body {
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background:
-    linear-gradient(135deg, rgba(255, 214, 223, 0.35), transparent 34%),
-    linear-gradient(215deg, rgba(199, 231, 247, 0.48), transparent 32%),
+    linear-gradient(180deg, rgba(255, 237, 192, 0.9), rgba(255, 214, 223, 0.42) 20%, transparent 46%),
+    linear-gradient(135deg, rgba(144, 226, 232, 0.36), transparent 34%),
+    linear-gradient(215deg, rgba(255, 135, 158, 0.22), transparent 34%),
     linear-gradient(180deg, var(--cream), #fffaf3 44%, #fbf4ff);
 }
 
@@ -68,69 +69,22 @@ a {
 }
 
 .topbar {
-  align-items: center;
-  backdrop-filter: blur(18px);
-  background: rgba(255, 248, 236, 0.78);
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  gap: 20px;
-  justify-content: space-between;
-  left: 0;
-  padding: 14px 32px;
-  position: sticky;
-  right: 0;
+  background:
+    linear-gradient(90deg, rgba(116, 215, 232, 0.48), rgba(255, 237, 166, 0.54) 48%, rgba(255, 122, 149, 0.36)),
+    url("/assets/smooth-pigment-transition.png") center / cover;
+  height: 92px;
+  mask-image: linear-gradient(180deg, #000 12%, rgba(0, 0, 0, 0.72) 55%, transparent 100%);
+  pointer-events: none;
+  position: absolute;
   top: 0;
-  z-index: 10;
-}
-
-.brand,
-.top-links {
-  align-items: center;
-  display: flex;
-}
-
-.brand {
-  color: var(--plum);
-  font-weight: 850;
-  gap: 10px;
-  text-decoration: none;
-}
-
-.brand-mark {
-  align-items: center;
-  background: linear-gradient(135deg, var(--butter), var(--blush));
-  border: 1px solid rgba(94, 70, 62, 0.12);
-  border-radius: 8px;
-  display: inline-flex;
-  height: 34px;
-  justify-content: center;
-  width: 34px;
-}
-
-.top-links {
-  gap: 8px;
-}
-
-.top-links a {
-  border-radius: 8px;
-  color: var(--muted);
-  font-size: 0.93rem;
-  font-weight: 750;
-  padding: 9px 12px;
-  text-decoration: none;
-}
-
-.top-links a:focus-visible,
-.top-links a:hover {
-  background: rgba(255, 214, 223, 0.48);
-  color: var(--plum);
-  outline: none;
+  width: 100%;
+  z-index: 0;
 }
 
 main {
   margin: 0 auto;
   max-width: 1180px;
-  padding: 34px 24px 80px;
+  padding: 26px 24px 80px;
   position: relative;
   z-index: 1;
 }
@@ -232,7 +186,9 @@ h1 {
 }
 
 .hero-art-panel {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 246, 228, 0.92));
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.36), rgba(255, 246, 228, 0.74)),
+    url("/assets/smooth-pigment-transition.png") center / cover;
   min-height: 432px;
   overflow: hidden;
   padding: 12px;
@@ -745,19 +701,7 @@ h1 {
 
 @media (max-width: 720px) {
   .topbar {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-    padding: 12px 16px;
-  }
-
-  .top-links {
-    width: 100%;
-  }
-
-  .top-links a {
-    flex: 1;
-    text-align: center;
+    height: 70px;
   }
 
   main {
@@ -829,10 +773,6 @@ h1 {
   }
 
   .search-box input {
-    font-size: 0.95rem;
-  }
-
-  .brand span:last-child {
     font-size: 0.95rem;
   }
 

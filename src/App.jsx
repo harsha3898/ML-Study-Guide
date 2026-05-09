@@ -182,19 +182,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <header className="topbar">
-        <a className="brand" href="#top" aria-label="Kawaii Data Career Hub home">
-          <span className="brand-mark" aria-hidden="true">
-            <Sparkles size={19} />
-          </span>
-          <span>Kawaii Data Career Hub</span>
-        </a>
-        <nav className="top-links" aria-label="Main navigation">
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#roadmap">Roadmap</a>
-        </nav>
-      </header>
+      <header className="topbar" aria-hidden="true" />
 
       <main id="top">
         <section className="hero-grid" aria-labelledby="page-title">
@@ -222,7 +210,7 @@ export default function App() {
           </div>
 
           <div className="hero-art-panel" aria-label="Kawaii data study illustration">
-            <img src="/assets/kawaii-data-study.webp" alt="Kawaii study desk with data charts and laptop" />
+            <img src="/assets/kawaii.jpg" alt="Kawaii pastel drinks with cute dessert characters" />
           </div>
         </section>
 

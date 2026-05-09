@@ -2,6 +2,7 @@ node_modules/
 dist/
 .tools/
 .deploy-staging/
+.deploy-staging-clean/
 .netlify/
 .env
 *.log
